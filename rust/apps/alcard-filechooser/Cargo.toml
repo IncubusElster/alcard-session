@@ -7,7 +7,7 @@ edition.workspace = true
 rust-version.workspace = true
 
 [dependencies]
-alcard-l10n = { path = "../../crates/alcard-l10n" }
+alcard-l10n = { path = "../../../vendor/alcairn-libs/rust/crates/alcard-l10n" }
 async-channel = "2"
 crossterm = "=0.29.0"
 futures-lite = "2"
